@@ -1,0 +1,582 @@
+You're right. The previous document focused on the **design system and UX**, but Ship Studio performs much better when every section has **real marketing copy**. Below is a complete content direction that matches the premium visual style.
+
+---
+
+# Brand Name
+
+## **VOLTRA**
+
+### Tagline
+
+**The Future Moves Quietly.**
+
+Alternative Taglines
+
+* Crafted for Tomorrow.
+* Electricity, Perfected.
+* Power Without Noise.
+* Performance Reimagined.
+* Luxury in Motion.
+
+---
+
+# Brand Story
+
+Voltra was created with one purpose—to redefine what premium electric mobility should feel like. Every vehicle is engineered to blend breathtaking performance, intelligent technology, and timeless craftsmanship into an experience that feels effortless. This is not simply transportation. It is a new standard of movement designed for the next generation.
+
+---
+
+# HERO
+
+### Small Label
+
+NEW • 2027 ELECTRIC COLLECTION
+
+---
+
+# Heading
+
+## Drive Beyond Tomorrow.
+
+---
+
+# Description
+
+Experience a new era of electric performance where every detail is engineered with precision. From exhilarating acceleration to intelligent autonomy, Voltra transforms every journey into something extraordinary.
+
+---
+
+### Primary Button
+
+Reserve Yours
+
+---
+
+### Secondary Button
+
+Explore Collection
+
+---
+
+### Floating Statistics
+
+**820 KM**
+
+Maximum Range
+
+---
+
+**2.8 Seconds**
+
+0–100 km/h
+
+---
+
+**980 HP**
+
+Dual Performance Motors
+
+---
+
+**30 Minutes**
+
+10–80% Fast Charge
+
+---
+
+# FEATURED MODELS
+
+---
+
+## VOLTRA ONE
+
+### Category
+
+Luxury Performance Sedan
+
+### Description
+
+Designed for those who expect elegance without compromise. The Voltra One combines exhilarating acceleration with an ultra-refined cabin, delivering effortless performance for every journey.
+
+### Specifications
+
+Range
+
+820 km
+
+Power
+
+980 hp
+
+Top Speed
+
+305 km/h
+
+Starting Price
+
+$96,900
+
+Button
+
+Discover Voltra One
+
+---
+
+## VOLTRA X
+
+### Category
+
+Luxury Electric SUV
+
+### Description
+
+Adventure meets sophistication. Spacious, intelligent, and remarkably powerful, the Voltra X adapts seamlessly from city streets to mountain roads.
+
+### Specifications
+
+Range
+
+760 km
+
+Power
+
+820 hp
+
+Top Speed
+
+270 km/h
+
+Price
+
+$89,500
+
+---
+
+## VOLTRA R
+
+### Category
+
+Performance Coupe
+
+### Description
+
+Pure driving excitement engineered with instant electric torque, lightweight construction, and precision handling for enthusiasts who demand more.
+
+### Specifications
+
+Range
+
+690 km
+
+Power
+
+1040 hp
+
+Top Speed
+
+340 km/h
+
+Price
+
+$124,900
+
+---
+
+# TECHNOLOGY
+
+---
+
+## Section Heading
+
+Intelligence Behind Every Journey
+
+---
+
+### Description
+
+Advanced software, intelligent engineering, and continuous innovation combine to create a driving experience that constantly evolves.
+
+---
+
+## Feature 01
+
+### Autonomous Vision
+
+Multiple AI-assisted cameras and advanced sensors continuously monitor your surroundings, enhancing awareness and improving safety in every environment.
+
+---
+
+## Feature 02
+
+### Quantum Drive System
+
+An intelligent power distribution platform delivers exceptional acceleration, increased efficiency, and perfectly balanced handling.
+
+---
+
+## Feature 03
+
+### Adaptive Intelligence
+
+Real-time learning automatically adjusts suspension, energy usage, and climate preferences based on your driving habits.
+
+---
+
+# BATTERY EXPERIENCE
+
+---
+
+## Heading
+
+Power That Never Holds You Back
+
+---
+
+### Description
+
+Every battery pack is engineered to maximize efficiency while minimizing charging time. Long-distance travel becomes effortless with intelligent energy management and next-generation fast charging.
+
+---
+
+### Scroll Story
+
+---
+
+#### Stage One
+
+10%
+
+Ready to Leave
+
+Your journey begins with confidence and intelligent route optimization.
+
+---
+
+#### Stage Two
+
+45%
+
+Smart Energy Distribution
+
+AI continuously adjusts power delivery to maximize efficiency.
+
+---
+
+#### Stage Three
+
+80%
+
+Ultra Fast Charging
+
+Recharge hundreds of kilometers in less than thirty minutes.
+
+---
+
+#### Stage Four
+
+100%
+
+Ready for Tomorrow
+
+Drive farther, charge less, and experience complete freedom.
+
+---
+
+# INTERIOR
+
+---
+
+## Heading
+
+Designed Around You
+
+---
+
+### Description
+
+Every surface, material, and interaction has been carefully considered to create an environment where technology disappears and comfort takes center stage.
+
+---
+
+### Features
+
+#### Panoramic Glass Roof
+
+Natural light transforms every journey into an immersive experience.
+
+---
+
+#### Sustainable Materials
+
+Premium vegan leather, recycled aluminum, and responsibly sourced wood create timeless luxury.
+
+---
+
+#### Immersive Audio
+
+A 24-speaker spatial sound system delivers concert-level clarity.
+
+---
+
+#### Minimal Cockpit
+
+Every control is intuitive, eliminating distractions while enhancing focus.
+
+---
+
+# PERFORMANCE
+
+---
+
+## Heading
+
+Engineered Without Compromise
+
+---
+
+### Description
+
+Exceptional acceleration, intelligent dynamics, and precise engineering combine to deliver an electric driving experience unlike anything before it.
+
+---
+
+### Statistics
+
+820 km
+
+Maximum Driving Range
+
+---
+
+980 hp
+
+Peak Performance
+
+---
+
+2.8 Seconds
+
+0–100 km/h
+
+---
+
+305 km/h
+
+Top Speed
+
+---
+
+350 kW
+
+Ultra Fast Charging
+
+---
+
+# COMPARISON
+
+---
+
+## Heading
+
+Built to Lead
+
+---
+
+### Description
+
+Every specification reflects our commitment to delivering the most advanced luxury electric vehicle in its class.
+
+---
+
+Comparison Table
+
+Voltra
+
+Tesla
+
+Lucid
+
+Mercedes EQ
+
+Metrics
+
+Range
+
+Horsepower
+
+Acceleration
+
+Charging
+
+Interior Quality
+
+Technology
+
+Warranty
+
+---
+
+# DESIGN PHILOSOPHY
+
+---
+
+## Heading
+
+Design That Endures
+
+---
+
+### Quote
+
+"We believe luxury should feel effortless. Every curve, every material, and every interaction exists for a reason."
+
+---
+
+### Supporting Paragraph
+
+Voltra embraces simplicity without sacrificing innovation. Every element is refined until only what truly matters remains.
+
+---
+
+# LIFESTYLE
+
+---
+
+## Heading
+
+More Than Driving
+
+---
+
+### Story One
+
+Morning Precision
+
+Glide silently through the city while intelligent assistance simplifies every commute.
+
+---
+
+### Story Two
+
+Weekend Escape
+
+Leave the ordinary behind with enough range to explore farther than ever before.
+
+---
+
+### Story Three
+
+Night Performance
+
+Experience breathtaking acceleration beneath the city lights with confidence and complete control.
+
+---
+
+### Story Four
+
+Recharge Anywhere
+
+The expanding Voltra charging network keeps your next destination within reach.
+
+---
+
+# TESTIMONIALS
+
+---
+
+## Heading
+
+Trusted by Visionaries
+
+---
+
+### Customer One
+
+"The quietness, craftsmanship, and performance completely changed the way I think about driving."
+
+**Sophia Martinez**
+
+Architect
+
+---
+
+### Customer Two
+
+"It feels less like a vehicle and more like a beautifully engineered experience."
+
+**Daniel Carter**
+
+Creative Director
+
+---
+
+### Customer Three
+
+"The technology disappears into the background, allowing you to simply enjoy the journey."
+
+**Emily Chen**
+
+Technology Consultant
+
+---
+
+# CTA
+
+## Heading
+
+The Future Starts Today.
+
+---
+
+### Description
+
+Reserve your Voltra today and experience the next generation of luxury electric mobility.
+
+---
+
+### Primary Button
+
+Reserve Now
+
+---
+
+### Secondary Button
+
+Book a Test Drive
+
+---
+
+# FOOTER
+
+### Navigation
+
+Models
+
+Technology
+
+Charging
+
+Experience
+
+Support
+
+Company
+
+Careers
+
+Newsroom
+
+Contact
+
+---
+
+### Newsletter Heading
+
+Stay Connected
+
+### Newsletter Text
+
+Receive exclusive product updates, launch events, and the latest innovations from Voltra.
+
+---
+

@@ -1,0 +1,400 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - link "VOLTRA" [ref=f4e5] [cursor=pointer]:
+        - /url: "#hero"
+      - navigation "Primary" [ref=f4e6]:
+        - link "Models" [ref=f4e7] [cursor=pointer]:
+          - /url: "#models"
+        - link "Technology" [ref=f4e8] [cursor=pointer]:
+          - /url: "#technology"
+        - link "Charging" [ref=f4e9] [cursor=pointer]:
+          - /url: "#battery"
+        - link "Experience" [ref=f4e10] [cursor=pointer]:
+          - /url: "#experience"
+        - link "About" [ref=f4e11] [cursor=pointer]:
+          - /url: "#philosophy"
+      - generic [ref=f4e12]:
+        - link "Reserve Now" [ref=f4e13] [cursor=pointer]:
+          - /url: "#cta"
+        - button "Open menu" [ref=f4e14] [cursor=pointer]
+  - main [ref=f4e17]:
+    - generic [ref=f4e18]:
+      - generic [ref=f4e19]:
+        - generic [ref=f4e20]:
+          - paragraph [ref=f4e21]: 2027 Electric Performance
+          - generic: VOLTRA
+        - img "Voltra One — luxury performance sedan" [ref=f4e23]
+      - generic [ref=f4e24]:
+        - heading "Drive Beyond Tomorrow." [level=1] [ref=f4e25]
+        - paragraph [ref=f4e26]: Experience uncompromising electric performance, intelligent engineering, and timeless luxury crafted for the roads of tomorrow.
+        - generic [ref=f4e27]:
+          - link "Reserve Now" [ref=f4e28] [cursor=pointer]:
+            - /url: "#cta"
+          - link "Explore Models" [ref=f4e29] [cursor=pointer]:
+            - /url: "#models"
+    - generic [ref=f4e31]:
+      - generic [ref=f4e32]:
+        - paragraph [ref=f4e33]: The Collection
+        - heading "Featured Models" [level=2] [ref=f4e34]
+        - paragraph [ref=f4e35]: Three machines. Three characters. Each engineered to a different idea of perfection.
+      - generic [ref=f4e36]:
+        - img "Voltra One — luxury performance sedan" [ref=f4e38]
+        - generic [ref=f4e39]:
+          - generic [ref=f4e40]: "01"
+          - paragraph [ref=f4e41]: Luxury Performance Sedan
+          - heading "Voltra One" [level=3] [ref=f4e42]
+          - paragraph [ref=f4e43]: Designed for those who expect elegance without compromise. The Voltra One combines exhilarating acceleration with an ultra-refined cabin, delivering effortless performance for every journey.
+          - generic [ref=f4e44]:
+            - generic [ref=f4e45]:
+              - generic [ref=f4e46]: 820 km
+              - generic [ref=f4e47]: Range
+            - generic [ref=f4e48]:
+              - generic [ref=f4e49]: 980 hp
+              - generic [ref=f4e50]: Power
+            - generic [ref=f4e51]:
+              - generic [ref=f4e52]: 305 km/h
+              - generic [ref=f4e53]: Top Speed
+            - generic [ref=f4e54]:
+              - generic [ref=f4e55]: $96,900
+              - generic [ref=f4e56]: Starting Price
+          - link "Discover Voltra One" [ref=f4e57] [cursor=pointer]:
+            - /url: "#cta"
+      - generic [ref=f4e58]:
+        - img "Voltra X — luxury electric SUV" [ref=f4e60]
+        - generic [ref=f4e61]:
+          - generic [ref=f4e62]: "02"
+          - paragraph [ref=f4e63]: Luxury Electric SUV
+          - heading "Voltra X" [level=3] [ref=f4e64]
+          - paragraph [ref=f4e65]: Adventure meets sophistication. Spacious, intelligent, and remarkably powerful, the Voltra X adapts seamlessly from city streets to mountain roads.
+          - generic [ref=f4e66]:
+            - generic [ref=f4e67]:
+              - generic [ref=f4e68]: 760 km
+              - generic [ref=f4e69]: Range
+            - generic [ref=f4e70]:
+              - generic [ref=f4e71]: 820 hp
+              - generic [ref=f4e72]: Power
+            - generic [ref=f4e73]:
+              - generic [ref=f4e74]: 270 km/h
+              - generic [ref=f4e75]: Top Speed
+            - generic [ref=f4e76]:
+              - generic [ref=f4e77]: $89,500
+              - generic [ref=f4e78]: Starting Price
+          - link "Discover Voltra X" [ref=f4e79] [cursor=pointer]:
+            - /url: "#cta"
+      - generic [ref=f4e80]:
+        - img "Voltra R — performance coupe" [ref=f4e82]
+        - generic [ref=f4e83]:
+          - generic [ref=f4e84]: "03"
+          - paragraph [ref=f4e85]: Performance Coupe
+          - heading "Voltra R" [level=3] [ref=f4e86]
+          - paragraph [ref=f4e87]: Pure driving excitement engineered with instant electric torque, lightweight construction, and precision handling for enthusiasts who demand more.
+          - generic [ref=f4e88]:
+            - generic [ref=f4e89]:
+              - generic [ref=f4e90]: 690 km
+              - generic [ref=f4e91]: Range
+            - generic [ref=f4e92]:
+              - generic [ref=f4e93]: 1040 hp
+              - generic [ref=f4e94]: Power
+            - generic [ref=f4e95]:
+              - generic [ref=f4e96]: 340 km/h
+              - generic [ref=f4e97]: Top Speed
+            - generic [ref=f4e98]:
+              - generic [ref=f4e99]: $124,900
+              - generic [ref=f4e100]: Starting Price
+          - link "Discover Voltra R" [ref=f4e101] [cursor=pointer]:
+            - /url: "#cta"
+    - generic [ref=f4e103]:
+      - generic [ref=f4e104]:
+        - paragraph [ref=f4e105]: Technology
+        - heading "Intelligence Behind Every Journey" [level=2] [ref=f4e106]
+        - paragraph [ref=f4e107]: Advanced software, intelligent engineering, and continuous innovation combine to create a driving experience that constantly evolves.
+      - generic [ref=f4e108]:
+        - article [ref=f4e109]:
+          - img "Autonomous Vision" [ref=f4e111]
+          - paragraph [ref=f4e112]: Feature 01
+          - heading "Autonomous Vision" [level=3] [ref=f4e113]
+          - paragraph [ref=f4e114]: Multiple AI-assisted cameras and advanced sensors continuously monitor your surroundings, enhancing awareness and improving safety in every environment.
+        - article [ref=f4e115]:
+          - img "Quantum Drive System" [ref=f4e117]
+          - paragraph [ref=f4e118]: Feature 02
+          - heading "Quantum Drive System" [level=3] [ref=f4e119]
+          - paragraph [ref=f4e120]: An intelligent power distribution platform delivers exceptional acceleration, increased efficiency, and perfectly balanced handling.
+        - article [ref=f4e121]:
+          - img "Adaptive Intelligence" [ref=f4e123]
+          - paragraph [ref=f4e124]: Feature 03
+          - heading "Adaptive Intelligence" [level=3] [ref=f4e125]
+          - paragraph [ref=f4e126]: Real-time learning automatically adjusts suspension, energy usage, and climate preferences based on your driving habits.
+    - generic [ref=f4e127]:
+      - generic [ref=f4e128]:
+        - paragraph [ref=f4e129]: Battery Experience
+        - heading "Power That Never Holds You Back" [level=2] [ref=f4e130]
+        - paragraph [ref=f4e131]: Every battery pack is engineered to maximize efficiency while minimizing charging time. Long-distance travel becomes effortless with intelligent energy management and next-generation fast charging.
+      - generic [ref=f4e133]:
+        - generic [ref=f4e134]: 10%
+        - generic [ref=f4e141]:
+          - paragraph [ref=f4e142]: Stage 01
+          - heading "Ready to Leave" [level=3] [ref=f4e143]
+          - paragraph [ref=f4e144]: Your journey begins with confidence and intelligent route optimization.
+        - generic [ref=f4e145]:
+          - generic [ref=f4e146]:
+            - generic [ref=f4e147]:
+              - text: "2.8"
+              - emphasis [ref=f4e148]: sec
+            - generic [ref=f4e149]: 0–100 km/h
+          - generic [ref=f4e150]:
+            - generic [ref=f4e151]:
+              - text: "820"
+              - emphasis [ref=f4e152]: km
+            - generic [ref=f4e153]: Maximum Range
+          - generic [ref=f4e154]:
+            - generic [ref=f4e155]:
+              - text: "350"
+              - emphasis [ref=f4e156]: kW
+            - generic [ref=f4e157]: Ultra Fast Charging
+          - generic [ref=f4e158]:
+            - generic [ref=f4e159]:
+              - text: "30"
+              - emphasis [ref=f4e160]: min
+            - generic [ref=f4e161]: 10–80% Charge
+    - generic [ref=f4e162]:
+      - generic [ref=f4e163]:
+        - paragraph [ref=f4e164]: Interior
+        - heading "Designed Around You" [level=2] [ref=f4e165]
+        - paragraph [ref=f4e166]: Every surface, material, and interaction has been carefully considered to create an environment where technology disappears and comfort takes center stage.
+      - generic [ref=f4e167]:
+        - article [ref=f4e168]:
+          - img "Panoramic Glass Roof" [ref=f4e170]
+          - generic [ref=f4e171]:
+            - generic [ref=f4e172]: "01"
+            - heading "Panoramic Glass Roof" [level=3] [ref=f4e173]
+            - paragraph [ref=f4e174]: Natural light transforms every journey into an immersive experience.
+        - article [ref=f4e175]:
+          - img "Sustainable Materials" [ref=f4e177]
+          - generic [ref=f4e178]:
+            - generic [ref=f4e179]: "02"
+            - heading "Sustainable Materials" [level=3] [ref=f4e180]
+            - paragraph [ref=f4e181]: Premium vegan leather, recycled aluminum, and responsibly sourced wood create timeless luxury.
+        - article [ref=f4e182]:
+          - img "Immersive Audio" [ref=f4e184]
+          - generic [ref=f4e185]:
+            - generic [ref=f4e186]: "03"
+            - heading "Immersive Audio" [level=3] [ref=f4e187]
+            - paragraph [ref=f4e188]: A 24-speaker spatial sound system delivers concert-level clarity.
+        - article [ref=f4e189]:
+          - img "Minimal Cockpit" [ref=f4e191]
+          - generic [ref=f4e192]:
+            - generic [ref=f4e193]: "04"
+            - heading "Minimal Cockpit" [level=3] [ref=f4e194]
+            - paragraph [ref=f4e195]: Every control is intuitive, eliminating distractions while enhancing focus.
+    - generic [ref=f4e197]:
+      - generic [ref=f4e198]:
+        - paragraph [ref=f4e199]: Performance
+        - heading "Engineered Without Compromise" [level=2] [ref=f4e200]
+        - paragraph [ref=f4e201]: Exceptional acceleration, intelligent dynamics, and precise engineering combine to deliver an electric driving experience unlike anything before it.
+      - generic [ref=f4e202]:
+        - generic [ref=f4e203]:
+          - generic [ref=f4e204]: "0"
+          - generic [ref=f4e205]: km
+          - generic [ref=f4e206]: Maximum Driving Range
+        - generic [ref=f4e207]:
+          - generic [ref=f4e208]: "0"
+          - generic [ref=f4e209]: hp
+          - generic [ref=f4e210]: Peak Performance
+        - generic [ref=f4e211]:
+          - generic [ref=f4e212]: "0"
+          - generic [ref=f4e213]: sec
+          - generic [ref=f4e214]: 0–100 km/h
+        - generic [ref=f4e215]:
+          - generic [ref=f4e216]: "0"
+          - generic [ref=f4e217]: km/h
+          - generic [ref=f4e218]: Top Speed
+        - generic [ref=f4e219]:
+          - generic [ref=f4e220]: "0"
+          - generic [ref=f4e221]: kW
+          - generic [ref=f4e222]: Ultra Fast Charging
+    - generic [ref=f4e224]:
+      - generic [ref=f4e225]:
+        - paragraph [ref=f4e226]: Comparison
+        - heading "Built to Lead" [level=2] [ref=f4e227]
+        - paragraph [ref=f4e228]: Every specification reflects our commitment to delivering the most advanced luxury electric vehicle in its class.
+      - table [ref=f4e230]:
+        - rowgroup [ref=f4e231]:
+          - row [ref=f4e232]:
+            - columnheader [ref=f4e233]
+            - columnheader "Voltra" [ref=f4e234]
+            - columnheader "Tesla" [ref=f4e235]
+            - columnheader "Lucid" [ref=f4e236]
+            - columnheader "Mercedes EQ" [ref=f4e237]
+        - rowgroup [ref=f4e238]:
+          - row [ref=f4e239]:
+            - rowheader "Range" [ref=f4e240]
+            - cell "820 km" [ref=f4e241]
+            - cell "647 km" [ref=f4e242]
+            - cell "700 km" [ref=f4e243]
+            - cell "680 km" [ref=f4e244]
+          - row [ref=f4e245]:
+            - rowheader "Horsepower" [ref=f4e246]
+            - cell "980 hp" [ref=f4e247]
+            - cell "1,020 hp" [ref=f4e248]
+            - cell "1,234 hp" [ref=f4e249]
+            - cell "536 hp" [ref=f4e250]
+          - row [ref=f4e251]:
+            - rowheader "Acceleration" [ref=f4e252]
+            - cell "2.8 s" [ref=f4e253]
+            - cell "2.1 s" [ref=f4e254]
+            - cell "1.9 s" [ref=f4e255]
+            - cell "4.1 s" [ref=f4e256]
+          - row [ref=f4e257]:
+            - rowheader "Charging" [ref=f4e258]
+            - cell "350 kW" [ref=f4e259]
+            - cell "250 kW" [ref=f4e260]
+            - cell "300 kW" [ref=f4e261]
+            - cell "200 kW" [ref=f4e262]
+          - row [ref=f4e263]:
+            - rowheader "Interior Quality" [ref=f4e264]
+            - cell "9.8" [ref=f4e265]
+            - cell "8.1" [ref=f4e266]
+            - cell "9.0" [ref=f4e267]
+            - cell "9.4" [ref=f4e268]
+          - row [ref=f4e269]:
+            - rowheader "Technology" [ref=f4e270]
+            - cell "AI-Native" [ref=f4e271]
+            - cell "Autopilot" [ref=f4e272]
+            - cell "DreamDrive" [ref=f4e273]
+            - cell "MBUX" [ref=f4e274]
+          - row [ref=f4e275]:
+            - rowheader "Warranty" [ref=f4e276]
+            - cell "8 years" [ref=f4e277]
+            - cell "4 years" [ref=f4e278]
+            - cell "4 years" [ref=f4e279]
+            - cell "4 years" [ref=f4e280]
+      - paragraph [ref=f4e281]: Specifications shown for comparison and may vary by configuration and market.
+    - generic [ref=f4e283]:
+      - generic [ref=f4e284]:
+        - paragraph [ref=f4e285]: Experience
+        - heading "More Than Driving" [level=2] [ref=f4e286]
+        - paragraph [ref=f4e287]: Voltra is built for the moments in between — the quiet commute, the open road, the late-night drive.
+      - generic [ref=f4e288]:
+        - article [ref=f4e289]:
+          - generic [ref=f4e291]:
+            - generic [ref=f4e292]: "01"
+            - heading "Morning Precision" [level=3] [ref=f4e293]
+            - paragraph [ref=f4e294]: Glide silently through the city while intelligent assistance simplifies every commute.
+        - article [ref=f4e295]:
+          - generic [ref=f4e297]:
+            - generic [ref=f4e298]: "02"
+            - heading "Weekend Escape" [level=3] [ref=f4e299]
+            - paragraph [ref=f4e300]: Leave the ordinary behind with enough range to explore farther than ever before.
+        - article [ref=f4e301]:
+          - generic [ref=f4e303]:
+            - generic [ref=f4e304]: "03"
+            - heading "Night Performance" [level=3] [ref=f4e305]
+            - paragraph [ref=f4e306]: Experience breathtaking acceleration beneath the city lights with complete control.
+        - article [ref=f4e307]:
+          - generic [ref=f4e309]:
+            - generic [ref=f4e310]: "04"
+            - heading "Recharge Anywhere" [level=3] [ref=f4e311]
+            - paragraph [ref=f4e312]: The expanding Voltra charging network keeps your next destination within reach.
+    - generic [ref=f4e314]:
+      - generic [ref=f4e315]:
+        - paragraph [ref=f4e316]: Voices
+        - heading "Trusted by Visionaries" [level=2] [ref=f4e317]
+      - generic [ref=f4e318]:
+        - blockquote [ref=f4e319]:
+          - generic [ref=f4e320]: “
+          - paragraph [ref=f4e321]: The quietness, craftsmanship, and performance completely changed the way I think about driving.
+          - generic [ref=f4e322]:
+            - strong [ref=f4e323]: Sophia Martinez
+            - generic [ref=f4e324]: Architect
+        - blockquote [ref=f4e325]:
+          - generic [ref=f4e326]: “
+          - paragraph [ref=f4e327]: It feels less like a vehicle and more like a beautifully engineered experience.
+          - generic [ref=f4e328]:
+            - strong [ref=f4e329]: Daniel Carter
+            - generic [ref=f4e330]: Creative Director
+        - blockquote [ref=f4e331]:
+          - generic [ref=f4e332]: “
+          - paragraph [ref=f4e333]: The technology disappears into the background, allowing you to simply enjoy the journey.
+          - generic [ref=f4e334]:
+            - strong [ref=f4e335]: Emily Chen
+            - generic [ref=f4e336]: Technology Consultant
+    - generic [ref=f4e338]:
+      - paragraph [ref=f4e339]: Design That Endures
+      - blockquote [ref=f4e340]:
+        - generic [ref=f4e341]: We believe luxury
+        - generic [ref=f4e343]: should feel effortless.
+        - generic [ref=f4e345]: Every curve, every material,
+        - generic [ref=f4e347]: and every interaction exists
+        - generic [ref=f4e349]: for a reason.
+      - paragraph [ref=f4e351]: Voltra embraces simplicity without sacrificing innovation. Every element is refined until only what truly matters remains.
+    - generic [ref=f4e353]:
+      - paragraph [ref=f4e354]: Reserve Yours
+      - heading "The Future Starts Today." [level=2] [ref=f4e355]
+      - paragraph [ref=f4e356]: Reserve your Voltra today and experience the next generation of luxury electric mobility.
+      - generic [ref=f4e357]:
+        - link "Reserve Now" [ref=f4e358] [cursor=pointer]:
+          - /url: "#hero"
+        - link "Book a Test Drive" [ref=f4e359] [cursor=pointer]:
+          - /url: "#cta"
+  - contentinfo [ref=f4e360]:
+    - generic [ref=f4e361]:
+      - generic [ref=f4e362]:
+        - generic [ref=f4e363]:
+          - link "VOLTRA" [ref=f4e364] [cursor=pointer]:
+            - /url: "#hero"
+          - paragraph [ref=f4e365]: The future moves quietly.
+        - generic [ref=f4e366]:
+          - heading "Stay Connected" [level=3] [ref=f4e367]
+          - paragraph [ref=f4e368]: Receive exclusive product updates, launch events, and the latest innovations from Voltra.
+          - generic [ref=f4e369]:
+            - textbox "Email address" [ref=f4e370]:
+              - /placeholder: Your email
+            - button "Subscribe" [ref=f4e371] [cursor=pointer]
+      - generic [ref=f4e372]:
+        - generic [ref=f4e373]:
+          - heading "Company" [level=4] [ref=f4e374]
+          - link "Design" [ref=f4e375] [cursor=pointer]:
+            - /url: "#philosophy"
+          - link "Voices" [ref=f4e376] [cursor=pointer]:
+            - /url: "#testimonials"
+          - link "Careers" [ref=f4e377] [cursor=pointer]:
+            - /url: "#cta"
+          - link "Newsroom" [ref=f4e378] [cursor=pointer]:
+            - /url: "#cta"
+        - generic [ref=f4e379]:
+          - heading "Experience" [level=4] [ref=f4e380]
+          - link "Models" [ref=f4e381] [cursor=pointer]:
+            - /url: "#models"
+          - link "Technology" [ref=f4e382] [cursor=pointer]:
+            - /url: "#technology"
+          - link "Charging" [ref=f4e383] [cursor=pointer]:
+            - /url: "#battery"
+          - link "Interior" [ref=f4e384] [cursor=pointer]:
+            - /url: "#interior"
+        - generic [ref=f4e385]:
+          - heading "Support" [level=4] [ref=f4e386]
+          - link "Contact" [ref=f4e387] [cursor=pointer]:
+            - /url: "#cta"
+          - link "Book a Test Drive" [ref=f4e388] [cursor=pointer]:
+            - /url: "#cta"
+          - link "Owner Support" [ref=f4e389] [cursor=pointer]:
+            - /url: "#cta"
+      - generic [ref=f4e390]:
+        - paragraph [ref=f4e391]: © 2027 Voltra Motors. All rights reserved.
+        - generic [ref=f4e392]:
+          - link "Instagram" [ref=f4e393] [cursor=pointer]:
+            - /url: "#"
+          - link "X" [ref=f4e394] [cursor=pointer]:
+            - /url: "#"
+          - link "YouTube" [ref=f4e395] [cursor=pointer]:
+            - /url: "#"
+          - link "LinkedIn" [ref=f4e396] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=f4e397]:
+          - link "Privacy" [ref=f4e398] [cursor=pointer]:
+            - /url: "#hero"
+          - link "Terms" [ref=f4e399] [cursor=pointer]:
+            - /url: "#hero"
+          - link "Cookies" [ref=f4e400] [cursor=pointer]:
+            - /url: "#hero"

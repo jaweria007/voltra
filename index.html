@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOLTRA — The Future Moves Quietly</title>
+  <meta name="description" content="Voltra redefines premium electric mobility. 820 km range, 980 hp, 0–100 in 2.8 seconds. Crafted for tomorrow.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600&family=Inter:wght@400;500&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand">VOLTRA</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#models">Models</a>
+        <a href="#technology">Technology</a>
+        <a href="#battery">Charging</a>
+        <a href="#cta">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#cta" class="btn btn-primary btn-sm nav-reserve" data-magnetic>Reserve Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Mobile">
+      <a href="#models">Models</a>
+      <a href="#technology">Technology</a>
+      <a href="#battery">Charging</a>
+      <a href="#cta">About</a>
+      <a href="#cta" class="btn btn-primary mobile-cta">Reserve Now</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-floor" aria-hidden="true"></div>
+      <div class="hero-stage">
+        <div class="hero-word-wrap">
+          <p class="hero-label" data-hero-fade>2027 Electric Performance</p>
+          <div class="hero-word" id="heroWord" aria-hidden="true">VOLTRA</div>
+        </div>
+        <div class="hero-bg" data-hero-tilt>
+          <img src="public/hero image.png" alt="Voltra One — luxury performance sedan" fetchpriority="high">
+        </div>
+      </div>
+
+      <div class="hero-inner">
+        <h1 class="hero-title" data-hero-fade>Drive Beyond Tomorrow.</h1>
+        <p class="hero-desc" data-hero-fade>Experience uncompromising electric performance, intelligent engineering, and timeless luxury crafted for the roads of tomorrow.</p>
+        <div class="hero-cta" data-hero-fade>
+          <a href="#cta" class="btn btn-primary btn-lg" data-magnetic>Reserve Now</a>
+          <a href="#models" class="btn btn-ghost btn-lg">Explore Models</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODELS ============ -->
+    <section class="models" id="models">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>The Collection</p>
+          <h2 class="section-title" data-reveal>Featured Models</h2>
+          <p class="section-sub" data-reveal>Three machines. Three characters. Each engineered to a different idea of perfection.</p>
+        </header>
+
+        <div class="model-row">
+          <div class="model-media" data-reveal>
+            <img src="public/voltra one 1.png" alt="Voltra One — luxury performance sedan">
+          </div>
+          <div class="model-info" data-reveal>
+            <span class="model-index">01</span>
+            <p class="model-category">Luxury Performance Sedan</p>
+            <h3 class="model-name">Voltra One</h3>
+            <p class="model-desc">Designed for those who expect elegance without compromise. The Voltra One combines exhilarating acceleration with an ultra-refined cabin, delivering effortless performance for every journey.</p>
+            <div class="model-specs">
+              <div class="spec"><span class="spec-value" data-count="820" data-suffix=" km">0</span><span class="spec-label">Range</span></div>
+              <div class="spec"><span class="spec-value" data-count="980" data-suffix=" hp">0</span><span class="spec-label">Power</span></div>
+              <div class="spec"><span class="spec-value" data-count="305" data-suffix=" km/h">0</span><span class="spec-label">Top Speed</span></div>
+              <div class="spec"><span class="spec-value" data-count="96900" data-prefix="$">0</span><span class="spec-label">Starting Price</span></div>
+            </div>
+            <a href="#cta" class="btn btn-ghost" data-magnetic>Discover Voltra One</a>
+          </div>
+        </div>
+
+        <div class="model-row model-row--reverse">
+          <div class="model-media" data-reveal>
+            <img src="public/voltra one 1.png" alt="Voltra X — luxury electric SUV">
+          </div>
+          <div class="model-info" data-reveal>
+            <span class="model-index">02</span>
+            <p class="model-category">Luxury Electric SUV</p>
+            <h3 class="model-name">Voltra X</h3>
+            <p class="model-desc">Adventure meets sophistication. Spacious, intelligent, and remarkably powerful, the Voltra X adapts seamlessly from city streets to mountain roads.</p>
+            <div class="model-specs">
+              <div class="spec"><span class="spec-value" data-count="760" data-suffix=" km">0</span><span class="spec-label">Range</span></div>
+              <div class="spec"><span class="spec-value" data-count="820" data-suffix=" hp">0</span><span class="spec-label">Power</span></div>
+              <div class="spec"><span class="spec-value" data-count="270" data-suffix=" km/h">0</span><span class="spec-label">Top Speed</span></div>
+              <div class="spec"><span class="spec-value" data-count="89500" data-prefix="$">0</span><span class="spec-label">Starting Price</span></div>
+            </div>
+            <a href="#cta" class="btn btn-ghost" data-magnetic>Discover Voltra X</a>
+          </div>
+        </div>
+
+        <div class="model-row">
+          <div class="model-media" data-reveal>
+            <img src="public/voltra one 1.png" alt="Voltra R — performance coupe">
+          </div>
+          <div class="model-info" data-reveal>
+            <span class="model-index">03</span>
+            <p class="model-category">Performance Coupe</p>
+            <h3 class="model-name">Voltra R</h3>
+            <p class="model-desc">Pure driving excitement engineered with instant electric torque, lightweight construction, and precision handling for enthusiasts who demand more.</p>
+            <div class="model-specs">
+              <div class="spec"><span class="spec-value" data-count="690" data-suffix=" km">0</span><span class="spec-label">Range</span></div>
+              <div class="spec"><span class="spec-value" data-count="1040" data-suffix=" hp">0</span><span class="spec-label">Power</span></div>
+              <div class="spec"><span class="spec-value" data-count="340" data-suffix=" km/h">0</span><span class="spec-label">Top Speed</span></div>
+              <div class="spec"><span class="spec-value" data-count="124900" data-prefix="$">0</span><span class="spec-label">Starting Price</span></div>
+            </div>
+            <a href="#cta" class="btn btn-ghost" data-magnetic>Discover Voltra R</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNOLOGY ============ -->
+    <section class="technology" id="technology">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Technology</p>
+          <h2 class="section-title" data-reveal>Intelligence Behind Every Journey</h2>
+          <p class="section-sub" data-reveal>Advanced software, intelligent engineering, and continuous innovation combine to create a driving experience that constantly evolves.</p>
+        </header>
+
+        <div class="tech-grid">
+          <article class="tech-block" data-reveal>
+            <div class="tech-visual">
+              <img src="public/Autonomous Vision.jpg" alt="Autonomous Vision"/>
+            </div>
+            <p class="tech-index">Feature 01</p>
+            <h3 class="tech-name">Autonomous Vision</h3>
+            <p class="tech-desc">Multiple AI-assisted cameras and advanced sensors continuously monitor your surroundings, enhancing awareness and improving safety in every environment.</p>
+          </article>
+
+          <article class="tech-block tech-block--mid" data-reveal>
+            <div class="tech-visual">
+              <img src="public/Quantum Drive System.jpg" alt="Quantum Drive System"/>
+            </div>
+            <p class="tech-index">Feature 02</p>
+            <h3 class="tech-name">Quantum Drive System</h3>
+            <p class="tech-desc">An intelligent power distribution platform delivers exceptional acceleration, increased efficiency, and perfectly balanced handling.</p>
+          </article>
+
+          <article class="tech-block" data-reveal>
+            <div class="tech-visual">
+              <img src="public/Adaptive Intelligence.jpg" alt="Adaptive Intelligence"/>
+            </div>
+            <p class="tech-index">Feature 03</p>
+            <h3 class="tech-name">Adaptive Intelligence</h3>
+            <p class="tech-desc">Real-time learning automatically adjusts suspension, energy usage, and climate preferences based on your driving habits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BATTERY ============ -->
+    <section class="battery" id="battery">
+      <div class="container battery-intro">
+        <p class="eyebrow" data-reveal>Battery Experience</p>
+        <h2 class="section-title" data-reveal>Power That Never Holds You Back</h2>
+        <p class="section-sub" data-reveal>Every battery pack is engineered to maximize efficiency while minimizing charging time. Long-distance travel becomes effortless with intelligent energy management and next-generation fast charging.</p>
+      </div>
+
+      <div class="battery-pin">
+        <div class="battery-stage">
+          <div class="battery-visual" data-reveal>
+            <div class="battery-cell">
+              <div class="battery-shell">
+                <div class="battery-fill" id="batteryFill"></div>
+                <div class="battery-shine"></div>
+              </div>
+              <div class="battery-nub"></div>
+              <div class="battery-pct" id="batteryPct">10<span>%</span></div>
+            </div>
+            <div class="energy-dots" id="energyDots" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="battery-copy">
+            <div class="b-stage is-active" data-stage="10">
+              <p class="b-stage-no">Stage 01</p>
+              <h3 class="b-stage-title">Ready to Leave</h3>
+              <p class="b-stage-desc">Your journey begins with confidence and intelligent route optimization.</p>
+            </div>
+            <div class="b-stage" data-stage="45">
+              <p class="b-stage-no">Stage 02</p>
+              <h3 class="b-stage-title">Smart Energy Distribution</h3>
+              <p class="b-stage-desc">AI continuously adjusts power delivery to maximize efficiency across every kilometre.</p>
+            </div>
+            <div class="b-stage" data-stage="80">
+              <p class="b-stage-no">Stage 03</p>
+              <h3 class="b-stage-title">Ultra Fast Charging</h3>
+              <p class="b-stage-desc">Recharge hundreds of kilometres in less than thirty minutes.</p>
+            </div>
+            <div class="b-stage" data-stage="100">
+              <p class="b-stage-no">Stage 04</p>
+              <h3 class="b-stage-title">Ready for Tomorrow</h3>
+              <p class="b-stage-desc">Drive farther, charge less, and experience complete freedom.</p>
+            </div>
+          </div>
+
+          <div class="battery-specs" id="batterySpecs">
+            <div class="bspec" data-spec="10">
+              <span class="bspec-value">2.8 <em>sec</em></span>
+              <span class="bspec-label">0&ndash;100 km/h</span>
+            </div>
+            <div class="bspec" data-spec="45">
+              <span class="bspec-value">820 <em>km</em></span>
+              <span class="bspec-label">Maximum Range</span>
+            </div>
+            <div class="bspec" data-spec="80">
+              <span class="bspec-value">350 <em>kW</em></span>
+              <span class="bspec-label">Ultra Fast Charging</span>
+            </div>
+            <div class="bspec" data-spec="100">
+              <span class="bspec-value">30 <em>min</em></span>
+              <span class="bspec-label">10&ndash;80% Charge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTERIOR ============ -->
+    <section class="interior" id="interior">
+      <div class="container interior-intro">
+        <p class="eyebrow" data-reveal>Interior</p>
+        <h2 class="section-title" data-reveal>Designed Around You</h2>
+        <p class="section-sub" data-reveal>Every surface, material, and interaction has been carefully considered to create an environment where technology disappears and comfort takes center stage.</p>
+      </div>
+
+      <div class="interior-stack">
+        <article class="interior-panel">
+          <div class="panel-art" data-parallax="0.10">
+            <img src="public/Designed Around You card image.jpg" alt="Panoramic Glass Roof"/>
+          </div>
+          <div class="panel-copy" data-reveal>
+            <span class="panel-index">01</span>
+            <h3 class="panel-title">Panoramic Glass Roof</h3>
+            <p class="panel-desc">Natural light transforms every journey into an immersive experience.</p>
+          </div>
+        </article>
+
+        <article class="interior-panel">
+          <div class="panel-art" data-parallax="0.10">
+            <img src="public/sustainable material.jpg" alt="Sustainable Materials"/>
+          </div>
+          <div class="panel-copy" data-reveal>
+            <span class="panel-index">02</span>
+            <h3 class="panel-title">Sustainable Materials</h3>
+            <p class="panel-desc">Premium vegan leather, recycled aluminum, and responsibly sourced wood create timeless luxury.</p>
+          </div>
+        </article>
+
+        <article class="interior-panel">
+          <div class="panel-art" data-parallax="0.10">
+            <img src="public/immersive audio.jpg" alt="Immersive Audio"/>
+          </div>
+          <div class="panel-copy" data-reveal>
+            <span class="panel-index">03</span>
+            <h3 class="panel-title">Immersive Audio</h3>
+            <p class="panel-desc">A 24-speaker spatial sound system delivers concert-level clarity.</p>
+          </div>
+        </article>
+
+        <article class="interior-panel">
+          <div class="panel-art" data-parallax="0.10">
+            <img src="public/hidden control.jpg" alt="Hidden Controls"/>
+          </div>
+          <div class="panel-copy" data-reveal>
+            <span class="panel-index">04</span>
+            <h3 class="panel-title">Hidden Controls</h3>
+            <p class="panel-desc">Every control is intuitive, eliminating distractions while enhancing focus.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PERFORMANCE ============ -->
+    <section class="performance" id="performance">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Performance</p>
+          <h2 class="section-title" data-reveal>Engineered Without Compromise</h2>
+          <p class="section-sub" data-reveal>Exceptional acceleration, intelligent dynamics, and precise engineering combine to deliver an electric driving experience unlike anything before it.</p>
+        </header>
+
+        <div class="stats-grid">
+          <div class="stat" data-reveal>
+            <span class="stat-value" data-count="820" data-suffix="">0</span>
+            <span class="stat-unit">km</span>
+            <span class="stat-label">Maximum Driving Range</span>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat-value" data-count="980">0</span>
+            <span class="stat-unit">hp</span>
+            <span class="stat-label">Peak Performance</span>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat-value" data-count="2.8" data-decimals="1">0</span>
+            <span class="stat-unit">sec</span>
+            <span class="stat-label">0&ndash;100 km/h</span>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat-value" data-count="305">0</span>
+            <span class="stat-unit">km/h</span>
+            <span class="stat-label">Top Speed</span>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat-value" data-count="350">0</span>
+            <span class="stat-unit">kW</span>
+            <span class="stat-label">Ultra Fast Charging</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPARISON ============ -->
+    <section class="comparison" id="comparison">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Comparison</p>
+          <h2 class="section-title" data-reveal>Built to Lead</h2>
+          <p class="section-sub" data-reveal>Every specification reflects our commitment to delivering the most advanced luxury electric vehicle in its class.</p>
+        </header>
+
+        <div class="table-scroll" data-reveal>
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col" class="row-label"></th>
+                <th scope="col" class="col-voltra">Voltra</th>
+                <th scope="col">Tesla</th>
+                <th scope="col">Lucid</th>
+                <th scope="col">Mercedes EQ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="row-label">Range</th>
+                <td class="col-voltra">820 <small>km</small></td>
+                <td>647 <small>km</small></td>
+                <td>700 <small>km</small></td>
+                <td>680 <small>km</small></td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-label">Horsepower</th>
+                <td class="col-voltra">980 <small>hp</small></td>
+                <td>1,020 <small>hp</small></td>
+                <td>1,234 <small>hp</small></td>
+                <td>536 <small>hp</small></td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-label">Acceleration</th>
+                <td class="col-voltra">2.8 <small>s</small></td>
+                <td>2.1 <small>s</small></td>
+                <td>1.9 <small>s</small></td>
+                <td>4.1 <small>s</small></td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-label">Charging</th>
+                <td class="col-voltra">350 <small>kW</small></td>
+                <td>250 <small>kW</small></td>
+                <td>300 <small>kW</small></td>
+                <td>200 <small>kW</small></td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-label">Interior Quality</th>
+                <td class="col-voltra">9.8</td>
+                <td>8.1</td>
+                <td>9.0</td>
+                <td>9.4</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-label">Technology</th>
+                <td class="col-voltra">AI-Native</td>
+                <td>Autopilot</td>
+                <td>DreamDrive</td>
+                <td>MBUX</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-label">Warranty</th>
+                <td class="col-voltra">8 <small>years</small></td>
+                <td>4 <small>years</small></td>
+                <td>4 <small>years</small></td>
+                <td>4 <small>years</small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note" data-reveal>Specifications shown for comparison and may vary by configuration and market.</p>
+      </div>
+    </section>
+
+
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="cta">
+      <div class="container cta-inner">
+        <p class="eyebrow" data-reveal>Reserve Yours</p>
+        <h2 class="cta-title" data-reveal>The Future Starts Today.</h2>
+        <p class="cta-sub" data-reveal>Reserve your Voltra today and experience the next generation of luxury electric mobility.</p>
+        <div class="cta-buttons" data-reveal>
+          <a href="#hero" class="btn btn-primary btn-lg" data-magnetic>Reserve Now</a>
+          <a href="#cta" class="btn btn-ghost btn-lg">Book a Test Drive</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand">VOLTRA</a>
+          <p>The future moves quietly.</p>
+        </div>
+        <div class="footer-newsletter">
+          <h3 class="newsletter-title">Stay Connected</h3>
+          <p>Receive exclusive product updates, launch events, and the latest innovations from Voltra.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email" aria-label="Email address" required>
+            <button type="submit" class="btn btn-primary btn-sm" data-magnetic>Subscribe</button>
+          </form>
+          <p class="newsletter-ok" id="newsletterOk" hidden>Thank you. Welcome to the future.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="flink-group">
+          <h4>Company</h4>
+          <a href="#cta">About</a>
+          <a href="#cta">Careers</a>
+          <a href="#cta">Newsroom</a>
+        </div>
+        <div class="flink-group">
+          <h4>Experience</h4>
+          <a href="#models">Models</a>
+          <a href="#technology">Technology</a>
+          <a href="#battery">Charging</a>
+          <a href="#interior">Interior</a>
+        </div>
+        <div class="flink-group">
+          <h4>Support</h4>
+          <a href="#cta">Contact</a>
+          <a href="#cta">Book a Test Drive</a>
+          <a href="#cta">Owner Support</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2027 Voltra Motors. All rights reserved.</p>
+        <div class="legal">
+          <a href="#hero">Privacy</a>
+          <a href="#hero">Terms</a>
+          <a href="#hero">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

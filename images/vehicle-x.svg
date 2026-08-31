@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" role="img" aria-label="Voltra X — luxury electric SUV">
+  <defs>
+    <linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5f5f2"/>
+      <stop offset="0.4" stop-color="#deded9"/>
+      <stop offset="0.75" stop-color="#a7a7a2"/>
+      <stop offset="1" stop-color="#6b6b66"/>
+    </linearGradient>
+    <linearGradient id="glassG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#202122"/>
+      <stop offset="1" stop-color="#0b0c0d"/>
+    </linearGradient>
+    <linearGradient id="rimG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0f0f0"/>
+      <stop offset="0.5" stop-color="#9a9a9a"/>
+      <stop offset="1" stop-color="#5a5a5a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dfe9f5" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#dfe9f5" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#dfe9f5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="reflect" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dfe9f5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#dfe9f5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="soft2"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="640" fill="#0a0a0c"/>
+  <ellipse cx="720" cy="290" rx="500" ry="340" fill="url(#spot)" filter="url(#soft2)"/>
+  <ellipse cx="720" cy="580" rx="590" ry="40" fill="url(#reflect)" filter="url(#soft)"/>
+
+  <ellipse cx="720" cy="580" rx="540" ry="20" fill="#000000" opacity="0.8" filter="url(#soft)"/>
+
+  <path fill="url(#bodyG)" fill-rule="evenodd" d="M200 468 C193 424 202 384 250 362 C315 330 410 314 505 312 C590 310 640 314 705 296 C750 282 770 250 795 240 C855 228 945 228 1015 244 C1065 256 1100 272 1140 296 C1190 328 1230 360 1250 396 C1262 422 1260 446 1248 468 Z M285 486 A95 95 0 1 0 475 486 A95 95 0 1 0 285 486 Z M975 486 A95 95 0 1 0 1165 486 A95 95 0 1 0 975 486 Z"/>
+
+  <path fill="url(#glassG)" opacity="0.97" d="M585 314 C655 312 700 268 762 252 C842 236 942 238 1012 254 C1062 266 1092 282 1128 302 C1150 315 1142 332 1120 332 C1032 326 952 322 892 318 C800 314 640 314 585 314 Z"/>
+  <path d="M612 310 C694 310 736 266 798 252 C880 236 968 240 1042 260 C1080 272 1100 282 1122 296" stroke="#ffffff" stroke-opacity="0.28" stroke-width="3" fill="none"/>
+  <path d="M600 318 L742 260 C802 252 882 252 962 260 C1012 266 1042 274 1082 290" stroke="#ffffff" stroke-opacity="0.12" stroke-width="14" fill="none"/>
+
+  <path d="M245 366 C425 330 640 318 905 320 C1065 324 1200 344 1252 372" stroke="#ffffff" stroke-opacity="0.30" stroke-width="3" fill="none"/>
+
+  <path d="M242 374 C252 352 270 342 292 340 L326 340 C304 352 282 366 270 388 Z" fill="#f4f9ff" opacity="0.8"/>
+  <path d="M1246 390 C1242 408 1236 426 1226 440 L1254 438 C1262 418 1264 398 1260 378 Z" fill="#e8f1ff" opacity="0.8"/>
+
+  <g>
+    <circle cx="380" cy="486" r="95" fill="#0b0b0d"/>
+    <circle cx="380" cy="486" r="95" fill="none" stroke="#222224" stroke-width="6"/>
+    <circle cx="380" cy="486" r="50" fill="none" stroke="url(#rimG)" stroke-width="9"/>
+    <circle cx="380" cy="486" r="50" fill="none" stroke="#9aa7b5" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="13 18"/>
+    <circle cx="380" cy="486" r="18" fill="none" stroke="#f0f0f0" stroke-opacity="0.9" stroke-width="4"/>
+    <path d="M380 428 L380 392 M380 544 L380 580 M326 446 L300 420 M434 526 L460 552 M442 446 L468 420 M318 526 L292 552" stroke="#f0f0f0" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="1070" cy="486" r="95" fill="#0b0b0d"/>
+    <circle cx="1070" cy="486" r="95" fill="none" stroke="#222224" stroke-width="6"/>
+    <circle cx="1070" cy="486" r="50" fill="none" stroke="url(#rimG)" stroke-width="9"/>
+    <circle cx="1070" cy="486" r="50" fill="none" stroke="#9aa7b5" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="13 18"/>
+    <circle cx="1070" cy="486" r="18" fill="none" stroke="#f0f0f0" stroke-opacity="0.9" stroke-width="4"/>
+    <path d="M1070 428 L1070 392 M1070 544 L1070 580 M1016 446 L990 420 M1124 526 L1150 552 M1132 446 L1158 420 M1008 526 L982 552" stroke="#f0f0f0" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

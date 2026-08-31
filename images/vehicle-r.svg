@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" role="img" aria-label="Voltra R — performance coupe">
+  <defs>
+    <linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35436b"/>
+      <stop offset="0.35" stop-color="#1b2745"/>
+      <stop offset="0.7" stop-color="#0f1730"/>
+      <stop offset="1" stop-color="#080c1a"/>
+    </linearGradient>
+    <linearGradient id="glassG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101624"/>
+      <stop offset="1" stop-color="#06080f"/>
+    </linearGradient>
+    <linearGradient id="rimG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8d8d8"/>
+      <stop offset="0.5" stop-color="#7d7d7d"/>
+      <stop offset="1" stop-color="#464646"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4FA8FF" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#4FA8FF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#4FA8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="reflect" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4FA8FF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#4FA8FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="soft2"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="640" fill="#06070d"/>
+  <ellipse cx="720" cy="300" rx="500" ry="340" fill="url(#spot)" filter="url(#soft2)"/>
+  <ellipse cx="720" cy="580" rx="590" ry="40" fill="url(#reflect)" filter="url(#soft)"/>
+
+  <ellipse cx="720" cy="580" rx="540" ry="20" fill="#000000" opacity="0.8" filter="url(#soft)"/>
+
+  <path fill="url(#bodyG)" fill-rule="evenodd" d="M170 474 C162 430 172 388 218 366 C292 332 400 320 510 320 C600 318 650 322 715 304 C755 290 772 262 790 254 C858 244 952 246 1022 270 C1098 296 1172 330 1208 354 C1250 384 1272 420 1262 452 L1252 474 Z M285 492 A92 92 0 1 0 469 492 A92 92 0 1 0 285 492 Z M1011 492 A92 92 0 1 0 1195 492 A92 92 0 1 0 1011 492 Z"/>
+
+  <path fill="url(#glassG)" opacity="0.96" d="M595 322 C662 320 712 270 780 260 C862 250 954 254 1022 276 C1078 294 1108 314 1148 338 C1170 351 1158 370 1134 370 C1042 362 940 330 878 322 C800 322 640 322 595 322 Z"/>
+  <path d="M617 318 C694 318 738 268 802 260 C876 252 960 256 1030 278" stroke="#7f9bd6" stroke-opacity="0.4" stroke-width="3" fill="none"/>
+  <path d="M604 328 L742 266 C800 258 880 258 960 266 C1010 272 1040 280 1080 296" stroke="#cfe0ff" stroke-opacity="0.12" stroke-width="16" fill="none"/>
+
+  <path d="M222 376 C420 340 640 326 910 326 C1070 328 1198 346 1258 378" stroke="#4FA8FF" stroke-opacity="0.34" stroke-width="3" fill="none"/>
+  <path d="M270 392 C470 356 700 346 940 348" stroke="#ffffff" stroke-opacity="0.16" stroke-width="5" fill="none"/>
+
+  <path d="M210 384 C220 360 238 348 258 346 L292 346 C270 358 248 372 236 394 Z" fill="#d6e9ff" opacity="0.6"/>
+  <path d="M1258 386 C1254 406 1248 424 1238 440 L1266 438 C1274 418 1276 396 1272 374 Z" fill="#4FA8FF" opacity="0.75"/>
+
+  <g>
+    <circle cx="377" cy="492" r="92" fill="#08080d"/>
+    <circle cx="377" cy="492" r="92" fill="none" stroke="#1c1c24" stroke-width="6"/>
+    <circle cx="377" cy="492" r="48" fill="none" stroke="url(#rimG)" stroke-width="9"/>
+    <circle cx="377" cy="492" r="48" fill="none" stroke="#4FA8FF" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="12 17"/>
+    <circle cx="377" cy="492" r="17" fill="none" stroke="#d9d9d9" stroke-opacity="0.85" stroke-width="4"/>
+    <path d="M377 436 L377 404 M377 548 L377 580 M327 452 L301 428 M427 532 L453 556 M433 452 L459 428 M321 532 L295 556" stroke="#d9d9d9" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="1103" cy="492" r="92" fill="#08080d"/>
+    <circle cx="1103" cy="492" r="92" fill="none" stroke="#1c1c24" stroke-width="6"/>
+    <circle cx="1103" cy="492" r="48" fill="none" stroke="url(#rimG)" stroke-width="9"/>
+    <circle cx="1103" cy="492" r="48" fill="none" stroke="#4FA8FF" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="12 17"/>
+    <circle cx="1103" cy="492" r="17" fill="none" stroke="#d9d9d9" stroke-opacity="0.85" stroke-width="4"/>
+    <path d="M1103 436 L1103 404 M1103 548 L1103 580 M1053 452 L1027 428 M1153 532 L1179 556 M1159 452 L1185 428 M1047 532 L1021 556" stroke="#d9d9d9" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
